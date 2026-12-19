@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vozes, Memórias e Afetos — Livro digital · Mulheres Mil · IF Sudeste MG</title>
+<meta name="description" content="O Caderno de Escrevivência no Programa Mulheres Mil: memórias, aldravias, poemas e Árvore da Vida das alunas do curso Operadora de Computador — IF Sudeste MG, Campus São João Nepomuceno (2026).">
+<meta name="theme-color" content="#1f1712">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Vozes, Memórias e Afetos">
+<meta property="og:description" content="O Caderno de Escrevivência no Programa Mulheres Mil — IF Sudeste MG, Campus São João Nepomuceno · 2026">
+<meta property="og:image" content="img/capa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="paginas/sm/001.webp">
+<script>
+  /* Kindle (tela de tinta eletrônica): o navegador é antigo, então oferecemos o modo leitura. */
+  (function () {
+    var ua = navigator.userAgent || "";
+    if (/Kindle\//.test(ua) && !/Silk/.test(ua)) { window.location.replace("leitura.html"); }
+  })();
+</script>
+</head>
+<body>
+<a class="pular" href="leitura.html">Ir para a versão em texto (acessível)</a>
+
+<header class="topo">
+  <div class="marca">
+    <span class="selo">Mulheres Mil · IF Sudeste MG</span>
+    <h1>Vozes, Memórias <em>e</em> Afetos</h1>
+  </div>
+  <nav class="acoes" aria-label="Ações do livro">
+    <button type="button" class="btn" data-abre="sumario" aria-controls="sumario">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Sumário</span>
+    </button>
+    <button type="button" class="btn" data-abre="baixar" aria-controls="baixar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg><span>Baixar · Kindle</span>
+    </button>
+    <a class="btn so-desktop" href="leitura.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 9h14M5 13h14M5 17h9"/></svg><span>Modo leitura</span>
+    </a>
+    <button type="button" class="btn icone" data-abre="sobre" aria-controls="sobre" aria-label="Sobre o projeto">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main class="palco" id="palco">
+  <button type="button" class="seta seta-esq" id="anterior" aria-label="Página anterior">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+  </button>
+  <div class="mesa" id="mesa">
+    <div id="livro" class="livro" aria-roledescription="livro" aria-label="Vozes, Memórias e Afetos"></div>
+    <div class="carregando" id="carregando">
+      <img src="paginas/sm/001.webp" alt="">
+      <p>Abrindo o livro…</p>
+    </div>
+  </div>
+  <button type="button" class="seta seta-dir" id="proxima" aria-label="Próxima página">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </button>
+</main>
+
+<footer class="controles">
+  <button type="button" class="btn icone" id="inicio" aria-label="Ir para a capa">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M18 5l-8 7 8 7"/></svg>
+  </button>
+  <button type="button" class="btn icone so-celular" id="anterior2" aria-label="Página anterior">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+  </button>
+  <div class="regua">
+    <label for="barra" class="visualmente-oculto">Ir para a página</label>
+    <input type="range" id="barra" min="1" max="62" value="1" step="1">
+    <output id="indicador" for="barra" aria-live="polite">Capa</output>
+  </div>
+  <button type="button" class="btn icone so-celular" id="proxima2" aria-label="Próxima página">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </button>
+  <button type="button" class="btn icone" id="zoom" aria-label="Ampliar página">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8.5v5M8.5 11h5"/></svg>
+  </button>
+  <button type="button" class="btn icone so-desktop" id="telacheia" aria-label="Tela cheia">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+  </button>
+</footer>
+
+<!-- Sumário -->
+<aside class="gaveta" id="sumario" aria-label="Sumário" hidden>
+  <div class="gaveta-topo">
+    <h2>Sumário</h2>
+    <button type="button" class="btn icone" data-fecha aria-label="Fechar sumário">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <ol class="lista-capitulos" id="lista-capitulos"></ol>
+</aside>
+
+<!-- Baixar / Kindle -->
+<div class="janela" id="baixar" role="dialog" aria-modal="true" aria-labelledby="t-baixar" hidden>
+  <div class="cartao">
+    <button type="button" class="btn icone fechar" data-fecha aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <h2 id="t-baixar">Leve o livro com você</h2>
+    <div class="opcoes">
+      <a class="opcao" href="downloads/Vozes-Memorias-e-Afetos.epub" download>
+        <strong>EPUB para Kindle</strong>
+        <span>Texto ajustável, ilustrações dos capítulos e sumário navegável. Funciona no Kindle, Google Play Livros e Apple Livros.</span>
+      </a>
+      <a class="opcao" href="downloads/Vozes-Memorias-e-Afetos.pdf" download>
+        <strong>PDF original</strong>
+        <span>A diagramação completa, como na versão impressa (14 MB).</span>
+      </a>
+      <a class="opcao" href="leitura.html">
+        <strong>Modo leitura</strong>
+        <span>Texto corrido no navegador, leve e acessível. Abre até no navegador do próprio Kindle.</span>
+      </a>
+    </div>
+    <details class="kindle">
+      <summary>Como mandar para o seu Kindle</summary>
+      <ol>
+        <li>Baixe o arquivo <strong>EPUB</strong> acima.</li>
+        <li>Acesse <a href="https://www.amazon.com.br/sendtokindle" target="_blank" rel="noopener">amazon.com.br/sendtokindle</a>, entre com a sua conta Amazon e envie o arquivo. Ou use o aplicativo Kindle no celular: <em>Compartilhar → Kindle</em>.</li>
+        <li>Também dá para enviar por e-mail para o endereço do seu Kindle (aparece em <em>Configurações → Sua conta</em>), com o EPUB como anexo.</li>
+        <li>Em alguns minutos o livro aparece na sua biblioteca.</li>
+      </ol>
+    </details>
+  </div>
+</div>
+
+<!-- Sobre -->
+<div class="janela" id="sobre" role="dialog" aria-modal="true" aria-labelledby="t-sobre" hidden>
+  <div class="cartao">
+    <button type="button" class="btn icone fechar" data-fecha aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <h2 id="t-sobre">Sobre o livro</h2>
+    <p><strong>Vozes, Memórias e Afetos — O Caderno de Escrevivência no Programa Mulheres Mil</strong> reúne os Trabalhos de Conclusão de Curso das alunas do curso <strong>FIC Operadora de Computador</strong>, do Programa Mulheres Mil, no Instituto Federal do Sudeste de Minas Gerais — Campus São João Nepomuceno (2026).</p>
+    <p>São 20 capítulos com memoriais de vida, aldravias, slams, escrevivências e a Árvore da Vida de cada autora, produzidos nas disciplinas de Mapa da Vida e Editores de Texto, com organização da professora Gleice Henriques.</p>
+    <p class="pequeno">Navegue clicando ou arrastando o canto das páginas, com as setas do teclado ou deslizando o dedo no celular. Os textos pertencem às suas autoras.</p>
+  </div>
+</div>
+
+<!-- Zoom -->
+<div class="lupa" id="lupa" role="dialog" aria-modal="true" aria-label="Página ampliada" hidden>
+  <div class="lupa-barra">
+    <span id="lupa-titulo">Página</span>
+    <button type="button" class="btn icone" data-fecha aria-label="Fechar página ampliada">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="lupa-area" id="lupa-area"><div id="lupa-paginas"></div></div>
+  <p class="lupa-dica">Toque na página para aproximar ou afastar</p>
+</div>
+
+<noscript>
+  <div class="semjs">
+    <p>Para folhear o livro é preciso ativar o JavaScript. Você pode ler a <a href="leitura.html">versão em texto</a> ou baixar o <a href="downloads/Vozes-Memorias-e-Afetos.pdf">PDF</a>.</p>
+  </div>
+</noscript>
+
+<script src="js/vendor/page-flip.browser.js"></script>
+<script src="js/livro-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
